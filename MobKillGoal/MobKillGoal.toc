@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Mob Kill Goal
+## Version: 1.0.0
+## Notes: Track a personal PvE kill goal.
+## SavedVariablesPerCharacter: MobKillGoalDB
+
+MobKillGoal.lua
+
